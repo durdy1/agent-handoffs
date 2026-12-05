@@ -18,7 +18,7 @@ Each file cites its sources and marks anything unconfirmed as "not verified." Th
 
 | Handoff | Topic | Version | Date | Raw URL |
 |---|---|---|---|---|
-| [ip-protection/agent-handoff.md](ip-protection/agent-handoff.md) | Protecting pipelines, workflows and IP on frontier-model platforms and agent harnesses | 1.0 | 2026-12-05 | [raw](https://raw.githubusercontent.com/durdyh2o-qubic/agent-handoffs/main/ip-protection/agent-handoff.md) |
+| [ip-protection/agent-handoff.md](ip-protection/agent-handoff.md) | Protecting pipelines, workflows and IP on frontier-model platforms and agent harnesses | 1.0 | 2026-12-05 | [raw](https://raw.githubusercontent.com/durdy1/agent-handoffs/main/ip-protection/agent-handoff.md) |
 
 ## License
 
